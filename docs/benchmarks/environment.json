@@ -1,0 +1,26 @@
+{
+  "system": "Windows-10-10.0.26300-SP0",
+  "machine": "AMD64",
+  "logical_cpus": 12,
+  "python": "3.10.11",
+  "opencv": "5.1.0",
+  "numpy": "2.2.6",
+  "runs": 20,
+  "profiles": [
+    "baseline",
+    "one",
+    "reuse",
+    "smart",
+    "half",
+    "quarter",
+    "compact"
+  ],
+  "inputs": [
+    "eb7ee433d0db94efe14023607afc9b135169dcc5978906bf978ef9f96e21311c",
+    "3f8e495fe8b89d1257c23b579dd3738f03ddf6be0356f32708b414591eef7b0b",
+    "3f86d6567c7bf0bf10b60a6988d75215b78ff8d2cd5b08c4fa27aff3adf3b17f",
+    "5622c09e5d5d18a1234878ad630c5bb9d8f86725dbbeb4c89164d43b568ad6e0",
+    "99da38e5dfb282562decaff90c2a36ed799582d2f59b0554257edd95040565ed",
+    "d75b36a380c193b402647bea67717d1de340c2607159c81883be60348cc407b8"
+  ]
+}

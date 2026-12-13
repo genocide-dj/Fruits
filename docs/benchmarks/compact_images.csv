@@ -1,0 +1,7 @@
+file,divisor,width,height,predictions,references,median_ms,stable,correct,missed,extra,wrong_or_review,precision,recall,exact
+images\fruit.jpg,1,1271,612,9,9,433.45,True,9,0,0,0,1.0,1.0,True
+images\unseen\fruit_01.jpg,1,1156,297,7,7,47.32,True,7,0,0,0,1.0,1.0,True
+images\unseen\fruit_02.jpg,4,1284,856,5,5,167.61,True,3,1,1,1,0.6,0.6,False
+images\unseen\fruit_03.jpg,1,1061,612,14,17,97.4,True,9,8,5,0,0.6429,0.5294,False
+images\unseen\fruit_04.jpg,4,648,864,11,9,351.17,True,4,4,6,1,0.3636,0.4444,False
+images\unseen\fruit_05.jpg,1,1090,696,16,20,131.69,True,12,6,2,2,0.75,0.6,False

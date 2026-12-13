@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Generated results
+outputs/
+
+# Local input photographs
+images/*
+!images/.gitkeep
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
